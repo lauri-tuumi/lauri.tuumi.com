@@ -10,6 +10,7 @@ const zNoteItem = z.object({
     pdfSrc: z.string().min(1),
     alt: z.string().min(1),
   }).optional(),
+  brand: z.literal("pories").optional(),
 });
 
 const zUiEntry = z.object({
@@ -180,8 +181,9 @@ const uiEn = {
           "Built the Pori Entrepreneurship Society website as a Next.js application, with a version-controlled codebase and an automated deployment workflow for publishing updates.",
           "In addition to static content and a links page, the site allows easy event publishing so non-technical content administrators can work efficiently without touching application code.",
         ],
-        link: { href: "https://www.pories.fi", label: "Visit site →" },
+        link: { href: "https://www.pories.fi", label: "Visit site" },
         logo: { src: "/pories-logo.svg", pdfSrc: "/pories-logo.png", alt: "PoriES logo" },
+        brand: "pories",
       },
     ],
   },
@@ -294,8 +296,9 @@ const uiFi = {
           "Rakensin Pori Entrepreneurship Societyn verkkosivuston Next.js-sovellukseksi, jonka koodi on versionhallinnassa ja jonka päivitykset julkaistaan automaattisen käyttöönottoprosessin avulla.",
           "Staattisen sisällön ja linkkisivun lisäksi sivusto mahdollistaa helpon tapahtumajulkaisun, jotta ei-tekniset sisällönhallinnoijat voivat työskennellä tehokkaasti ilman sovelluskoodiin koskemista.",
         ],
-        link: { href: "https://www.pories.fi", label: "Avaa sivusto →" },
+        link: { href: "https://www.pories.fi", label: "Avaa sivusto" },
         logo: { src: "/pories-logo.svg", pdfSrc: "/pories-logo.png", alt: "PoriES-logo" },
+        brand: "pories",
       },
     ],
   },

@@ -19,6 +19,14 @@ export type Theme = {
   tertiary: string;
 };
 
+export type NoteItem = {
+  title: string;
+  body: string | string[];
+  link?: { href: string; label: string };
+  logo?: { src: string; pdfSrc: string; alt: string };
+  brand?: "pories";
+};
+
 export const zSkill = z.object({
   name: z.string().min(1),
   level: z.number().int().min(1).max(5),
